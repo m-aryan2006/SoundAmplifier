@@ -1,0 +1,210 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101820"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SOUND AMPLIFIER"
+            android:textColor="#FFFFFF"
+            android:textSize="27sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LIVE AUDIO • RECORDING STUDIO"
+            android:textColor="#63D6B5"
+            android:textSize="11sp"
+            android:letterSpacing="0.12"
+            android:layout_marginTop="5dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1D2B38"
+            android:padding="18dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AUDIO ENGINE"
+                android:textColor="#9EAFBE"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="READY TO START"
+                android:textColor="#63D6B5"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/gainLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AMPLIFICATION  •  1x"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="26dp"/>
+
+            <SeekBar
+                android:id="@+id/gainSlider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="9"
+                android:progress="0"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Start at 1x and increase gradually."
+                android:textColor="#9EAFBE"
+                android:textSize="12sp"/>
+
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="START AMPLIFIER"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"/>
+
+            <Button
+                android:id="@+id/stopButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="STOP AMPLIFIER"
+                android:enabled="false"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1D2B38"
+            android:padding="18dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RECORDING STUDIO"
+                android:textColor="#FFFFFF"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/recordingState"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NOT RECORDING"
+                android:textColor="#9EAFBE"
+                android:textSize="13sp"
+                android:layout_marginTop="14dp"/>
+
+            <TextView
+                android:id="@+id/recordingTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="00:00"
+                android:textColor="#63D6B5"
+                android:textSize="42sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/recordButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="● START RECORDING"
+                android:enabled="false"/>
+
+            <Button
+                android:id="@+id/pauseRecordButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="PAUSE"
+                android:enabled="false"/>
+
+            <Button
+                android:id="@+id/saveRecordButton"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="SAVE RECORDING"
+                android:enabled="false"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1D2B38"
+            android:padding="16dp"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RECORDING STORAGE"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/folderText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Loading save location..."
+                android:textColor="#63D6B5"
+                android:textSize="11sp"
+                android:textIsSelectable="true"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SAVED RECORDINGS"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="26dp"
+            android:layout_marginBottom="14dp"/>
+
+        <LinearLayout
+            android:id="@+id/recordingsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Use headphones for safer listening. High amplification may cause feedback or hearing damage."
+            android:textColor="#9EAFBE"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:padding="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

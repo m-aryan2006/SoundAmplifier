@@ -1,0 +1,25 @@
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android build outputs
+*.apk
+*.aab
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code workspace settings (optional)
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
