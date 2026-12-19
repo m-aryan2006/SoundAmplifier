@@ -28,6 +28,7 @@
             android:letterSpacing="0.12"
             android:layout_marginTop="5dp"/>
 
+        <!-- AUDIO INPUT SELECTOR -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -35,6 +36,55 @@
             android:background="#1D2B38"
             android:padding="18dp"
             android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AUDIO INPUT SOURCE"
+                android:textColor="#9EAFBE"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/phoneMicButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="PHONE MICROPHONE"
+                android:layout_marginTop="12dp"/>
+
+            <Button
+                android:id="@+id/bluetoothMicButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="BLUETOOTH TWS MICROPHONE"/>
+
+            <TextView
+                android:id="@+id/inputSourceText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selected: Phone Microphone"
+                android:textColor="#63D6B5"
+                android:textSize="12sp"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bluetooth mode requires a connected headset with microphone support (HFP/SCO)."
+                android:textColor="#9EAFBE"
+                android:textSize="11sp"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- AUDIO ENGINE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#1D2B38"
+            android:padding="18dp"
+            android:layout_marginTop="18dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -93,8 +143,10 @@
                 android:layout_height="50dp"
                 android:text="STOP AMPLIFIER"
                 android:enabled="false"/>
+
         </LinearLayout>
 
+        <!-- RECORDING STUDIO -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -152,8 +204,10 @@
                 android:layout_height="50dp"
                 android:text="SAVE RECORDING"
                 android:enabled="false"/>
+
         </LinearLayout>
 
+        <!-- STORAGE -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -179,6 +233,7 @@
                 android:textSize="11sp"
                 android:textIsSelectable="true"
                 android:layout_marginTop="12dp"/>
+
         </LinearLayout>
 
         <TextView
